@@ -1,0 +1,14 @@
+SISTEMA DE GESTIÓN DE ENVÍOS - GRUPO 3
+======================================
+
+EN WINDOWS (SQL Server Express instalado):
+  1. Ejecutar BD_ENVIOS_G3.sql en SQL Server Management Studio.
+  2. Doble clic en INICIAR.bat.
+
+EN LA NUBE (GitHub Codespaces, no instala nada en la computadora):
+  1. Crear un Codespace de este repositorio (botón verde "Code" > Codespaces).
+     La primera vez tarda unos 10 minutos: crea SQL Server y la base de datos solo.
+  2. En la pestaña PORTS abrir el puerto 6080 (icono del globo). Contraseña: vscode
+  3. En la TERMINAL escribir:  bash iniciar.sh
+     El sistema aparece en la pestaña del escritorio (puerto 6080).
+  Para volver a los datos originales:  bash .devcontainer/crear_bd.sh --reiniciar
